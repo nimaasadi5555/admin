@@ -4,5 +4,11 @@
     "key": "Mohammed",
     "expirydate": "08-12-2027",
     "Allowoffline": false
+  },
+  {
+    "device_id": "20",
+    "key": "Sj",
+    "expirydate": "12-12-2028",
+    "Allowoffline": true
   }
 ]
